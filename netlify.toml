@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  functions = "dist"
+  publish = "dist"
+
+[dev]
+  command = "npm run dev"
+  port = 3000
+
+[[redirects]]
+  from = "/*"
+  to = "/index.js"
+  status = 200
